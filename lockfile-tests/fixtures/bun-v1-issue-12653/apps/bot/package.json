@@ -39,7 +39,7 @@
     "discord.js": "^14.21.0",
     "dotenv": "catalog:",
     "express": "^5.1.0",
-    "i18next": "^24.2.3",
+    "i18next": "^27.2.11",
     "i18next-fs-backend": "^2.6.0",
     "ioredis": "catalog:",
     "node-cron": "^4.2.1",
